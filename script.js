@@ -52,3 +52,29 @@ if (form) {
         form.reset();
     });
 }
+
+const themeToggle = document.querySelector("#themeToggle");
+
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+if (themeToggle) {
+    themeToggle.textContent = document.body.classList.contains("dark-mode")
+        ? "Switch to Light Mode"
+        : "Switch to Dark Mode";
+
+    themeToggle.addEventListener("click", function() {
+        document.body.classList.toggle("dark-mode");
+
+        const isDarkMode = document.body.classList.contains("dark-mode");
+
+        localStorage.setItem("theme", isDarkMode ? "dark" : "light");
+
+        themeToggle.textContent = isDarkMode
+            ? "Switch to Light Mode"
+            : "Switch to Dark Mode";
+    });
+}

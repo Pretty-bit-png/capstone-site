@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -96,6 +97,12 @@ a:hover {
     border: 1px solid #c7ccd3;
     border-radius: 8px;
     padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
 
 .project-card h3 {
@@ -203,4 +210,52 @@ footer {
     .projects-grid {
         grid-template-columns: 1fr;
     }
+}
+
+body.dark-mode {
+    background-color: #181818;
+    color: #f5f5f5;
+}
+
+.dark-mode section {
+    background-color: #292929;
+    border-color: #444;
+}
+
+.dark-mode .intro {
+    background-color: #333;
+}
+
+.dark-mode h2,
+.dark-mode .project-card h3 {
+    color: #ffffff;
+}
+
+.dark-mode .project-card {
+    background-color: #333;
+    border-color: #555;
+}
+
+.dark-mode a {
+    color: #ff8a9e;
+}
+
+.dark-mode a:hover {
+    color: #ffffff;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background-color: #333;
+    color: #ffffff;
+    border-color: #777;
+}
+
+.dark-mode footer,
+.dark-mode header {
+    background-color: #111;
+}
+
+.dark-mode #formMessage {
+    color: #ffffff;
 }
