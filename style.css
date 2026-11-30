@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Century Gothic", sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #3a3a3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.subtitle {
+    margin: 8px 0 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-link:hover {
+    color: #9E1B32;
+    border-bottom: 3px solid #9E1B32;
+}
+
+.nav-link:focus {
+    outline: 3px solid #9E1B32;
+    outline-offset: 3px;
+}
+
+.nav-link[aria-current="page"] {
+    border-bottom: 3px solid #9E1B32;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #d5d9df;
+    border-radius: 8px;
+}
+
+.intro {
+    background-color: #e9edf2;
+}
+
+h2 {
+    color: #36454F;
+    margin-top: 0;
+}
+
+a {
+    color: #9E1B32;
+}
+
+a:hover {
+    color: #3a3a3a;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #f5f7fa;
+    border: 1px solid #c7ccd3;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.project-card h3 {
+    color: #36454F;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aeb5bf;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 3px solid #9E1B32;
+    border-color: #9E1B32;
+}
+
+button {
+    background-color: #3a3a3a;
+    color: white;
+    border: 2px solid #3a3a3a;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #9E1B32;
+    border-color: #9E1B32;
+}
+
+button:focus {
+    outline: 3px solid #9E1B32;
+    outline-offset: 3px;
+}
+
+#formMessage {
+    font-weight: bold;
+    color: #3a3a3a;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background-color: white;
+    color: #3a3a3a;
+    padding: 10px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+footer {
+    background-color: #3a3a3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .nav-link {
+        display: block;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
